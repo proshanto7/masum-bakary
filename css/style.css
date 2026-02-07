@@ -173,12 +173,12 @@ margin-top: 75px;
 
 .banner span {
   text-align: center;
-  display: inline-block;
+  display: inline;
   background-color: #e88f2a;
   width: 70px;
   height: 70px;
   padding: 5px;
-  float: left;
+  float: inline-start;
   margin-right: 20px;
   position: relative;
 }

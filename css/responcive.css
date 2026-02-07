@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 420px) {
+  .Pacifico {
+    font-size: 15px;
+  }
+
+  .roboto {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .kalam {
+    margin-top: 15px;
+    font-size: 18px;
+  }
+
+  .osworld {
+    font-size: 18px;
+  }
+
+  .borderbotton::after {
+    width: 100px;
+  }
+  .borderbotton::before {
+    width: 30px;
+    height: 7px;
+    bottom: -28px;
+  }
+
+  .borderbotton {
+    margin-bottom: 50px;
+  }
+
+  /* bannar */
+
+  .banner h1 {
+    margin-left: 8px;
+    font-size: 25px;
+  }
+}
+
+@media screen and (max-width:1000px) {
+  .banner h1 {
+    margin-left: 8px;
+    font-size: 30px;
+  }
+
+
+}
